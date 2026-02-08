@@ -1,0 +1,9 @@
+faiss-cpu>=1.7.4
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.43
+langchain-openai>=0.1.25
+openai>=1.40.0
+python-dotenv>=1.0.1
+streamlit>=1.37.0
+tiktoken>=0.12.0
